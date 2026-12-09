@@ -36,7 +36,7 @@ executing==2.2.1
 farama-notifications==0.0.6
 fastjsonschema==2.21.2
 fastuuid==0.14.0
-filelock==4.2.1
+filelock==4.3.0
 flask==3.1.3
 flax==0.12.10
 fonttools==4.66.0
